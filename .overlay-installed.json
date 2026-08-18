@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "overlays": {
+    "stripe": {
+      "version": 3,
+      "files": {
+        "STRIPE_WIRING.md": "74b602b84d8bfc317d014cd128ad7187ac4cb9c38e8ea8fcd30dc391b47667cb",
+        "apps/client/src/lib/payments.ts": "f1c646dd816442ece9d3b1a4e3dfb001ae415eb5d637fcc029e752cd2e112443",
+        "apps/server/_core/route-registry.ts": "0fedb88d0d2dd364d0cd0724f5fe649b23f4224b0ac489850ae5ea01e70da2fa",
+        "apps/server/_test/infra/stripe/payments-route.test.ts": "4b47f149108a5175a3916594ac0b162da9826519d807c2e7dccce66166cff533",
+        "apps/server/_test/infra/stripe/route-registry.test.ts": "d5700f97674c8fa2249e57c271dd1333ab2253b19af5ae68cac7b7e4484935b5",
+        "apps/server/_test/infra/stripe/stripe-payments.test.ts": "af9675e8418a8d936c3eae96419351e7d6a66a62baaf754a07b655dcb6664527",
+        "apps/server/package.json": "9e6aab8d024d73e00e3d342a5c21a29e24421fb8f4a2025de831fc39eaaffedc",
+        "apps/server/routes/payments-webhook.route.ts": "c16cd4d897b677136bca5f85c85e8b25b8b53e4676696c00fe86a7dff6dd15f4",
+        "apps/server/routes/payments.route.ts": "0e79f6b46a992bf852ee294099a6de3db8b4674f9ccac844456a64620d27472d",
+        "apps/server/services/stripe-checkout-context.ts": "b0160d5ae2bb7af8d0e014ec4db92c46232ee19482cacb745bd0ffeb7c20366c",
+        "apps/server/services/stripe-payments.ts": "23075f194c6d1602536b8fdafa78ac042058ae81613e3a63ed3142ae1f4d926f",
+        "apps/server/services/stripe.server.ts": "34e93e77cc93f81a5db04f1d70ccb71cd48151c1e078ee5600649f089ad04452",
+        "pnpm-lock.yaml": "f1a8285bdf9c189063157fe0c8d635bcb82db0ea31daf88e9a03b5329e50b71d",
+        "scaffold-contract.anchors.json": "52710af4810dab09c86f40f9f7df64b7ca4b05a7db2c0025d6cf54b707fdd918"
+      },
+      "env": [
+        "STRIPE_ACTIVE_ENV",
+        "SKYWORK_STRIPE_PROJECT_SCOPE_ID",
+        "STRIPE_SANDBOX_ACCESS_TOKEN",
+        "STRIPE_SANDBOX_WEBHOOK_SECRET",
+        "STRIPE_CONNECTED_ACCOUNT_ID_SANDBOX",
+        "STRIPE_LIVE_ACCESS_TOKEN",
+        "STRIPE_LIVE_WEBHOOK_SECRET",
+        "STRIPE_CONNECTED_ACCOUNT_ID_LIVE",
+        "VITE_PAYMENTS_CLIENT_TOKEN"
+      ],
+      "wiringDoc": "STRIPE_WIRING.md",
+      "manual_wiring": [
+        "Read STRIPE_WIRING.md. After deploy, direct the user to the product Stripe settings UI. Do not collect Stripe keys in chat.",
+        "Dashboard only includes metadata-scoped transactions created after this version is installed and published."
+      ]
+    }
+  }
+}

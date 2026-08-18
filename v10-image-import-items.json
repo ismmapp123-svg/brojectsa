@@ -1,0 +1,92 @@
+[
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_398ed39356fb.jpg",
+    "slot": "brand.aliexpress.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_898e8ba36017.png",
+    "slot": "brand.amazon_sa.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_95ea3cfd6a70.png",
+    "slot": "brand.centrepoint.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_a4b2e875f759.jpg",
+    "slot": "brand.extra.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_60641dde8782.jpg",
+    "slot": "brand.goldenscent.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_204bb056140f.png",
+    "slot": "brand.iherb.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_b3d12b196505.jpg",
+    "slot": "brand.jarir.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_50c6b3721d90.png",
+    "slot": "brand.nahdi.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_a7e781b2748c.png",
+    "slot": "brand.namshi.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_4ab861889e57.png",
+    "slot": "brand.niceone.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_cca11d489e20.jpg",
+    "slot": "brand.noon.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_cf88e8083677.jpg",
+    "slot": "brand.ounass.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_266d9e6bd654.jpg",
+    "slot": "brand.saco.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_ebff92f5ed70.png",
+    "slot": "brand.shein.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  },
+  {
+    "file_path": "smart-finds-sa-pro-v10-source/apps/client/public/images/img_23eed82e0365.jpg",
+    "slot": "site.brand.logo",
+    "kind": "uploaded",
+    "provenance": { "tool": "website source checkout", "sourceType": "uploaded" }
+  }
+]
